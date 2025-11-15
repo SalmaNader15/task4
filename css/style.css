@@ -1,0 +1,132 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.one:hover {
+    color: white ;
+    text-decoration: underline;
+}
+.name:hover{
+    color: white;
+}
+.sec1 a{
+    color: #9D4EDD;
+}
+.sec2{
+    h1,p{
+        color: white;
+    }
+    h3,span{
+        color:#9D4EDD ;
+    }
+    a{
+        color:#9D4EDD ;
+        transition: all 0.3s ease;
+    }
+    a:hover{
+        color: white;
+        background-color: black;
+    }
+}
+.icon{
+    width: 116px;
+    height: 76px;
+    color:#9D4EDD ;
+    border-radius: 50%;
+    
+}
+.car{
+    border-radius: 20px;
+    border: 2px solid #9D4EDD;
+    transition: all 0.3s ease;
+    
+    h4{
+        color: white;
+    }
+}
+.car:hover{
+    border: 2px solid white;
+    scale: 1.1;
+   
+    
+}
+.car:hover  h4{
+        color:#9D4EDD ;
+    }
+    
+.circle{
+    position: relative;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: conic-gradient( #9D4EDD calc(var(--percent)*100%),white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    
+
+    span{
+        position: relative;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+    }
+}
+.circle::before{
+    content: "";
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #60189b;
+    position: absolute;
+}
+.circle:hover{
+    scale: 1.1;
+    color: #9D4EDD;
+    background-color: white;
+    
+    
+}
+.card1{
+    border: 2px solid #9D4EDD;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+.card1:hover{
+    border: 2px solid white;
+    scale: 1.1;
+
+}
+.sec5{
+    a{
+        color:#9D4EDD ;
+        transition: all 0.3s ease;
+    }
+    a:hover{
+        color: white;
+        background-color: black;
+    }
+}
+.two{
+    transition: all 0.3s ease;
+    border: 2px solid #9D4EDD;
+    border-radius: 20px;
+}
+.two:hover{
+    border: 2px solid white;
+    scale: 1.1;
+
+}
+.send{
+        color:#9D4EDD ;
+        transition: all 0.3s ease;
+    }
+    .send:hover{
+        color: white;
+        background-color: black;
+    }
